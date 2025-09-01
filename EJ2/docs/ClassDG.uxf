@@ -1,0 +1,32 @@
+<diagram program="umletino" version="15.1"><zoom_level>10</zoom_level><element><id>UMLClass</id><coordinates><x>0</x><y>50</y><w>400</w><h>190</h></coordinates><panel_attributes>Empresa
+--
+- nombre : String
+- fechaCreacion : String
+- ventasMes : double
+- numClientes : int
+--
++ Empresa(nombre:String, fecha:String, ventas:double, clientes:int)
++ getNombre() : String
++ getFechaCreacion() : String
+ + getVentasMes() : double
+ + getNumClientes() : int
+ + toString() : String</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>520</x><y>50</y><w>340</w><h>230</h></coordinates><panel_attributes>GestorEmpresas 
+--
+- empresas: Object [ ] [ ]
+- contador: int
+- CAPACIDAD_MAXIMA: int 
+--
++GestorEmpresas()
++ agregarEmpresa(nombre, fecha, ventas, clientes)
++ ordenarPorBurbuja(criterio,orden)
++ ordenarPorSeleccion(criterio,orden)
++ ordenarPorInsercion(criterio,orden)
++ mostrarEmpresas()
++ estaLlena(): boolean
++ estaVacia(): boolean </panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>590</x><y>380</y><w>210</w><h>70</h></coordinates><panel_attributes>Main
+--
++ main(args: String[])
++ mostrarMenu()</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>280</x><y>380</y><w>210</w><h>70</h></coordinates><panel_attributes>&lt;&lt;primitiva&gt;&gt;
+
+Scanner
+</panel_attributes><additional_attributes></additional_attributes></element><element><id>Relation</id><coordinates><x>390</x><y>130</y><w>150</w><h>30</h></coordinates><panel_attributes>lt=&lt;&lt;&lt;&lt;-&gt;&gt;</panel_attributes><additional_attributes>130;10;10;10</additional_attributes></element><element><id>Relation</id><coordinates><x>680</x><y>270</y><w>30</w><h>130</h></coordinates><panel_attributes>lt=&lt;&lt;-</panel_attributes><additional_attributes>10;110;10;10</additional_attributes></element><element><id>Relation</id><coordinates><x>480</x><y>400</y><w>130</w><h>30</h></coordinates><panel_attributes>lt=&lt;&lt;-</panel_attributes><additional_attributes>10;10;110;10</additional_attributes></element></diagram>
